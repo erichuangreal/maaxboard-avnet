@@ -22,7 +22,7 @@ Here is a photo of my setup:
 <p align="center">
   <img src="gallery/hardware.jpg" width="350">
   <br>
-  <em>Figure 2: Avnet MaaXBoard hardware showing HDMI, Ethernet, USB ports, microSD slot, and serial header.</em>
+  <em>Avnet MaaXBoard hardware showing HDMI, Ethernet, USB ports, microSD slot, and serial header.</em>
 </p>
 
 At first I accidentally swapped the white and green leads. Minicom opened but showed no logs.  
@@ -45,7 +45,17 @@ sudo minicom -D /dev/ttyUSB0 -b 115200
 When I first tried 9600 bps, the text was unlegible. So I set it to 115200 8N1, fixing it.
 
 I came across an issue, the minicom would run properly, but no text showed up.
-SHOW IMAGE OF MINICOM SETTINGS.
+<p align="center">
+  <img src="gallery/opening-minicom.png" width="550">
+  <br>
+  <em>Launching Minicom on the Ubuntu host to access the serial console.</em>
+</p>
+
+<p align="center">
+  <img src="gallery/minicom debug.png" width="550">
+  <br>
+  <em>Minicom configured for serial communication at 115200 baud (8N1).</em>
+</p>
 
 Debugging:
 When Hardware Flow Control was set to Yes, Minicom expected RTS/CTS signals that your Raspberry Pi cable didn’t provide.
