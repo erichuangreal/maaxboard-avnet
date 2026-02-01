@@ -25,13 +25,13 @@ This repo treats the MaaXBoard as a real embedded target, not a desktop Linux sy
 ## Photos / Gallery
 
 <p align="center">
-  <img src="gallery/setup.jpg" width="700">
+  <img src="gallery/setup.jpg" width="400">
   <br>
   <em>Figure 1: Complete MaaXBoard development setup including HDMI display, USB peripherals, serial connection, and host machine.</em>
 </p>
 
 <p align="center">
-  <img src="gallery/hardware.jpg" width="600">
+  <img src="gallery/hardware.jpg" width="200">
   <br>
   <em>Figure 2: Avnet MaaXBoard hardware showing HDMI, Ethernet, USB ports, microSD slot, and serial header.</em>
 </p>
