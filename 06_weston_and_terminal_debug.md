@@ -40,7 +40,11 @@ After disabling Weston
 - The boot time improved.
 - I could still manually start Weston later.
 
-ADD PICUTRES
+<p align="center">
+  <img src="gallery/display.jpg" width="650">
+  <br>
+  <em>Figure 4: Linux console login displayed over HDMI.</em>
+</p>
 
 ### Troubleshooting notes
 | Problem | Cause | Fix |
