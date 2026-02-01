@@ -19,7 +19,11 @@ My USB-to-TTL cable had **four color-coded leads**:
 | **Red** | 5 V | Do not connect | — | Board already powered separately |
 
 Here is a photo of my setup:
-INCLUDE HERE MY PHOTO
+<p align="center">
+  <img src="gallery/hardware.jpg" width="350">
+  <br>
+  <em>Figure 2: Avnet MaaXBoard hardware showing HDMI, Ethernet, USB ports, microSD slot, and serial header.</em>
+</p>
 
 At first I accidentally swapped the white and green leads. Minicom opened but showed no logs.  
 Once I reversed them, the boot messages finally appeared.
