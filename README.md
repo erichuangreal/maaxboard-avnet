@@ -22,16 +22,19 @@ This repo treats the MaaXBoard as a real embedded target, not a desktop Linux sy
 - **07_testing_common_issues.md** — common failures + fixes
 - **08_gallery.md** — build + hardware photos (see note below)
 
-## Photos / Gallery (coming soon)
-I completed the full build/bring-up process before taking good photos/screenshots, so the **gallery is currently a placeholder**. I’ll be uploading real images of:
-- the VM/Yocto setup,
-- BitBake build output,
-- SD flashing,
-- the MaaXBoard serial boot log,
-- HDMI/Weston output,
-- and the physical wiring/cables.
+## Photos / Gallery
 
-For now, the docs focus on the exact commands, configs, and debugging steps that worked for me.
+<p align="center">
+  <img src="gallery/setup.jpg" width="700">
+  <br>
+  <em>Figure 1: Complete MaaXBoard development setup including HDMI display, USB peripherals, serial connection, and host machine.</em>
+</p>
+
+<p align="center">
+  <img src="gallery/hardware.jpg" width="600">
+  <br>
+  <em>Figure 2: Avnet MaaXBoard hardware showing HDMI, Ethernet, USB ports, microSD slot, and serial header.</em>
+</p>
 
 ## How to use this repo
 Start with **00_index.md**, then follow the sections in order. Each file is written as a “do this → expect this → if it breaks, try this” checklist.
