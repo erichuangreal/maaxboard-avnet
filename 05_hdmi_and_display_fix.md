@@ -49,6 +49,12 @@ After applying the fix:
 - Display switched to the Weston desktop environment.
 - Serial console continued to work simultaneously.
 
+<p align="center">
+  <img src="gallery/hdmi.png" width="650">
+  <br>
+  <em>This is the file that had to be modified.</em>
+</p>
+
 ### Troubleshooting notes
 | Problem | Cause | Fix |
 |----------|--------|-----|
