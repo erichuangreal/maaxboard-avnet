@@ -39,10 +39,4 @@ This repo treats the MaaXBoard as a real embedded target, not a desktop Linux sy
 ## How to use this repo
 Start with **00_index.md**, then follow the sections in order. Each file is written as a “do this → expect this → if it breaks, try this” checklist.
 
----
-
-## NOTE:
-I apologize if there aren't any photos so far. I spent the summer going through the build procedure, but unfortunately did not think to document my process with pictures or screenshots. I will be going through the entire build, flash, and booting procedure again sometime in the future to provide this documentation with more visuals.
-
-**Author:** Eric Huang  
-**Last updated:** October 2025
+**Author:** Eric Huang
