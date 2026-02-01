@@ -27,6 +27,12 @@ After flashing, I inserted the SD card into the MaaXBoard, connected:
 
 Then I powered the board and opened Minicom to monitor the serial boot log. However, I ran through a lot of issues with setting up the minicom as well as the display monitor, which I will talk about in the next few sections.
 
+<p align="center">
+  <img src="gallery/flashed-sd.jpg" width="100">
+  <br>
+  <em>Figure 3: Industrial microSD card flashed with the embedded Linux image.</em>
+</p>
+
 ### Troubleshooting notes
 | Problem | Cause | Fix |
 |----------|--------|-----|
