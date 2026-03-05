@@ -1,6 +1,8 @@
-# 1. Environment Setup — Ubuntu VM for Yocto
+# 1. Environment Setup: Ubuntu VM for Yocto
 
-## Week 1 — Setting up the Virtual Machine
+This section gets the Ubuntu VM ready for Yocto: VirtualBox, dependencies, meta-maaxboard, and swap so the build does not run out of memory.
+
+## Week 1: Setting up the Virtual Machine
 ### VirtualBox Configuration
 | Setting | Value |
 |----------|--------|
@@ -48,7 +50,7 @@ sudo mkswap /swapfile
 sudo swapon /swapfile
 free -h
 ```
-This prevented memory exhaustion when buildling the Yocto image.
+This prevented memory exhaustion when building the Yocto image.
 
 ### Troubleshooting notes
 | Problem | Cause | Fix |

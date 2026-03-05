@@ -1,9 +1,10 @@
 # 7 · Testing and Common Issues
 
-## Week 5 — Testing, Debugging, and Lessons Learned
+This section is the quick reference for everything that went wrong during bring-up and how I fixed it. Use it for the big picture or when something breaks.
 
-Throughout the entire MaaXBoard setup and build process, I encountered multiple issues — from long BitBake builds to HDMI signal problems and serial console configuration errors.  
-This section summarizes those experiences and how I fixed them.
+## Week 5: Testing, Debugging, and Lessons Learned
+
+Throughout the entire MaaXBoard setup and build process, I encountered multiple issues, from long BitBake builds to HDMI signal problems and serial console configuration errors. This section summarizes those experiences and how I fixed them.
 
 ---
 
@@ -23,12 +24,12 @@ I also experimented with rebuilding kernels, testing the `dtoverlay_display` cha
 
 ### Common Observations
 
-- The **first BitBake build** took extremely long — several hours, especially during large packages like LLVM and Python3.
+- The **first BitBake build** took extremely long, several hours, especially during large packages like LLVM and Python3.
 - I had to rebuild multiple times due to small mistakes in the configuration files.
 - Adding a **64 GB swap file** on the VM was crucial to prevent “out of memory” errors.
 - The **USB keyboard** initially didn’t respond because of the wrong VirtualBox USB controller setting.
 - HDMI remained blank until I explicitly enabled `dtoverlay_display=hdmi`.
-- Weston launched automatically but opened only a tiny terminal — switching to `multi-user.target` solved that.
+- Weston launched automatically but opened only a tiny terminal; switching to `multi-user.target` solved that.
 
 ---
 
@@ -36,7 +37,7 @@ I also experimented with rebuilding kernels, testing the `dtoverlay_display` cha
 
 | Problem | Cause | Fix |
 |----------|--------|-----|
-| **Build froze for hours** | Compiling large packages (LLVM, Python3) | Wait. Avoid interrupting — BitBake still compiling internally |
+| **Build froze for hours** | Compiling large packages (LLVM, Python3) | Wait. Avoid interrupting; BitBake still compiling internally |
 | **VM froze during build** | All cores allocated to BitBake | Reduce to `-j4` and leave 1 CPU free |
 | **Out of memory / “Killed” message** | No swap file or insufficient memory | Create a 64 GB swap file (`fallocate -l 64G /swapfile`) |
 | **Keyboard not working on board** | Wrong VirtualBox USB controller | Enable USB 3.0 (xHCI) in VM settings |
@@ -76,4 +77,4 @@ I also experimented with rebuilding kernels, testing the `dtoverlay_display` cha
 ---
 
 After several weeks of debugging, the MaaXBoard finally booted reliably with both serial and HDMI access.  
-All issues — from long BitBake builds to Weston GUI scaling — were resolved through persistent testing and small configuration tweaks.
+All issues, from long BitBake builds to Weston GUI scaling, were resolved through persistent testing and small configuration tweaks.

@@ -1,10 +1,10 @@
 # 5 · HDMI and Display Fix
 
-## Week 4 — HDMI Debugging and Bring-Up
+I needed HDMI so I could use a normal monitor and keyboard for debugging instead of relying only on serial. This section documents how I fixed the black screen and what I learned about overlays.
 
-When I first powered on the MaaXBoard, the serial console worked, but **the HDMI monitor stayed completely black**.  
-The system was clearly booting, kernel logs appeared over UART, but no video output was detected.  
-This section documents how I fixed the HDMI display and what I learned about overlays.
+## Week 4: HDMI Debugging and Bring-Up
+
+When I first powered on the MaaXBoard, the serial console worked, but **the HDMI monitor stayed completely black**. The system was clearly booting, kernel logs appeared over UART, but no video output was detected. This section documents how I fixed the HDMI display and what I learned about overlays.
 
 ---
 

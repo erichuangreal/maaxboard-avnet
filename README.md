@@ -1,6 +1,6 @@
 # Setting up my linux image build
 
-This repo is my practical documentation for building and debugging a custom **Yocto Linux image** for the **Avnet MaaXBoard** from scratch inside an **Ubuntu 22.04 VirtualBox VM**. It covers environment setup, BitBake builds, SD flashing, and the most common bring-up issues (serial console, HDMI, Weston/terminal debugging).
+This repo is my practical documentation for building and debugging a custom **Yocto Linux image** for the **Avnet MaaXBoard** from scratch inside an **Ubuntu 22.04 VirtualBox VM**. It covers environment setup, BitBake builds, SD flashing, and the most common bring-up issues (serial console, HDMI, Weston/terminal debugging). I put it together so I could reproduce the build later and so anyone doing a first MaaXBoard bring-up has a single place to follow.
 
 ## What is the MaaXBoard?
 The **Avnet MaaXBoard** is an **embedded development board**. It is commonly used for:
@@ -12,15 +12,17 @@ The **Avnet MaaXBoard** is an **embedded development board**. It is commonly use
 
 This repo treats the MaaXBoard as a real embedded target, not a desktop Linux system.
 ## What’s in here
-- **00_index.md** — start here (table of contents + summary)
-- **01_environment_setup.md** — VM setup + dependencies + swap
-- **02_building_bitbake.md** — Yocto build environment + BitBake workflow
-- **03_flashing_sdcard.md** — writing the `.wic` image to an SD card
-- **04_serial_connection.md** — UART serial connection + troubleshooting
-- **05_hdmi_and_display_fix.md** — display/overlay fixes
-- **06_weston_and_terminal_debug.md** — disabling Weston / console boot
-- **07_testing_common_issues.md** — common failures + fixes
-- **08_gallery.md** — build + hardware photos (see note below)
+- **00_index.md**: start here (table of contents and summary)
+- **01_environment_setup.md**: VM setup, dependencies, and swap
+- **02_building_bitbake.md**: Yocto build environment and BitBake workflow
+- **03_flashing_sdcard.md**: writing the `.wic` image to an SD card
+- **04_serial_connection.md**: UART serial connection and troubleshooting
+- **05_hdmi_and_display_fix.md**: display and overlay fixes
+- **06_weston_and_terminal_debug.md**: disabling Weston and console boot
+- **07_testing_common_issues.md**: common failures and fixes (quick reference)
+- **08_booting_files.md**: boot chain (U-Boot SPL, U-Boot, kernel) with serial screenshots
+
+Gallery photos (setup, hardware, flashed SD) are in this README below.
 
 ## Photos / Gallery
 

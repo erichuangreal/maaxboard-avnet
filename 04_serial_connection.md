@@ -1,13 +1,14 @@
 # 4 · Serial Connection and Login
 
-## Week 3 — Connecting the MaaXBoard via UART (Serial)
+This section gets a serial console so you can see boot logs and log in over UART from the host.
 
-Setting up the serial console took a while — I used a **Raspberry Pi USB-to-TTL serial cable** to connect directly to the **40-pin GPIO header** on the MaaXBoard.  
-The pin layout is almost identical to a Raspberry Pi, but it took me several tries to get the wiring correct and see serial output in Minicom.
+## Week 3: Connecting the MaaXBoard via UART (Serial)
+
+Setting up the serial console took a while. I used a **Raspberry Pi USB-to-TTL serial cable** to connect directly to the **40-pin GPIO header** on the MaaXBoard. The pin layout is almost identical to a Raspberry Pi, but it took me several tries to get the wiring correct and see serial output in Minicom.
 
 ---
 
-### Hardware Setup — Using the Raspberry Pi UART Cable
+### Hardware Setup: Using the Raspberry Pi UART Cable
 
 My USB-to-TTL cable had **four color-coded leads**:
 
@@ -16,7 +17,7 @@ My USB-to-TTL cable had **four color-coded leads**:
 | **Black** | GND | GND | **Pin 6** | Common ground |
 | **White** | RXD | TXD | **Pin 8** | Cable receives board output |
 | **Green** | TXD | RXD | **Pin 10** | Cable transmits to board |
-| **Red** | 5 V | Do not connect | — | Board already powered separately |
+| **Red** | 5 V | Do not connect | (n/a) | Board already powered separately |
 
 Here is a photo of my setup:
 <p align="center">
@@ -71,7 +72,5 @@ Once you switched Hardware Flow Control → No, the text output started working.
 | **Cable not detected** | USB driver issue or missing device | Replug the cable and check `dmesg` for `ttyUSB` |
 
 
-Once the MaaXBoard booted from the SD card, the serial console showed:
-SHOW PICTURE OF SERIAL OUTPUT
-
+Once the MaaXBoard booted from the SD card, the serial console showed the boot log and login prompt. See [08 · Boot Chain](08_booting_files.md) for screenshots of U-Boot SPL, U-Boot, and kernel startup over serial.
 

@@ -1,6 +1,8 @@
 # 2 · Building the Yocto Image with BitBake
 
-## Week 2 — Yocto Build Setup and Configuration
+This section sets up the Yocto build environment and runs BitBake to produce the full image (kernel, rootfs, and .wic for SD).
+
+## Week 2: Yocto Build Setup and Configuration
 
 ### Setting up the Build Environment
 
@@ -66,16 +68,16 @@ After completion, build outputs appeared under
 build/tmp/deploy/images/maaxboard/
 ```
 Key files generated included,
-1. avnet-image-full-maaxboard.wic — bootable SD card image
-3. Image — compiled Linux kernel binary
-3. imx8mq-maaxboard.dtb — device tree blob
+1. avnet-image-full-maaxboard.wic: bootable SD card image
+2. Image: compiled Linux kernel binary
+3. imx8mq-maaxboard.dtb: device tree blob
 
 These files were later used for flashing, kernel testing, and debugging.
 
 ### Troubleshooting notes
 | Problem | Cause | Fix |
 |----------|--------|-----|
-| **Build froze for hours** | Large package (LLVM, Qt, Python3) compiling | Wait. Do NOT stop BitBake — it’s still building |
+| **Build froze for hours** | Large package (LLVM, Qt, Python3) compiling | Wait. Do NOT stop BitBake; it’s still building |
 | **System crashed mid-build** | All cores allocated to BitBake | Leave 1 core free (`-j4` if 5 cores total) |
 | **`bitbake` command not found** | Environment not sourced | Run `source sources/poky/oe-init-build-env` |
 | **Build corrupted after power loss** | Incomplete intermediate packages | Clean and rebuild: `bitbake -c cleanall avnet-image-full` |

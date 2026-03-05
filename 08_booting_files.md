@@ -1,4 +1,4 @@
-# 08 — Booting Files (U-Boot SPL → U-Boot → Linux Kernel)
+# 08 · Boot Chain (U-Boot SPL, U-Boot, Linux Kernel)
 
 This section documents the **early boot chain** on the Avnet MaaXBoard that I captured from the serial console (Minicom, `115200 8N1`). The screenshots below show the system progressing from **U-Boot SPL**, to **U-Boot main**, and finally to **Linux kernel startup**.
 

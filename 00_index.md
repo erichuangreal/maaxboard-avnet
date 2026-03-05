@@ -1,7 +1,6 @@
 # Yocto MaaXBoard Documentation
 
-Welcome to my technical documentation for building and debugging the **Avnet MaaXBoard Yocto Linux image** from scratch inside an Ubuntu VirtualBox VM.  
-This project documents every major step I took — from environment setup to full system bring-up and kernel debugging.
+Welcome to my technical documentation for building and debugging the **Avnet MaaXBoard Yocto Linux image** from scratch inside an Ubuntu VirtualBox VM. This project documents every major step I took, from environment setup to full system bring-up and kernel debugging. I wrote it so I could reproduce the build later and so anyone doing a first MaaXBoard bring-up has a single runbook.
 
 ---
 
@@ -16,6 +15,7 @@ This project documents every major step I took — from environment setup to ful
 | [05 · HDMI and Display Fix](05_hdmi_and_display_fix.md) | Enabling HDMI output and correcting overlay settings |
 | [06 · Weston and Terminal Debug](06_weston_and_terminal_debug.md) | Disabling Weston and booting directly into a root console |
 | [07 · Testing and Common Issues](07_testing_common_issues.md) | Summary of all major problems encountered and solutions |
+| [08 · Boot Chain](08_booting_files.md) | U-Boot SPL, U-Boot, and kernel startup (serial console screenshots) |
 
 ---
 
@@ -37,9 +37,9 @@ Each section contains real commands, problems I encountered, and how I solved th
 
 ## Gallery
 
-See the [Gallery](08_gallery.md) section for build screenshots and hardware photos.
+Build and hardware photos are in the [README](README.md#photos--gallery). Boot sequence screenshots are in [08 · Boot Chain](08_booting_files.md).
 
-*(Images located in `/docs/assets/`.)*
+*(Images are in the `gallery/` folder.)*
 
 ---
 

@@ -1,10 +1,10 @@
 # 6 · Weston and Terminal Debugging
 
-## Week 4 — Debugging the Default Display Environment
+The default Weston terminal was too small for comfortable debugging, so I switched to a full-screen console. This section covers how I disabled Weston and made the board boot into a root console.
 
-After fixing HDMI, the MaaXBoard booted successfully, but Weston opened only a **tiny terminal window in the top-left corner** of the screen.  
-It wasn’t practical for testing or debugging because it restricted visibility and didn’t give me full shell access.  
-This section covers how I debugged and reconfigured Weston so the board booted directly into a full-screen root console.
+## Week 4: Debugging the Default Display Environment
+
+After fixing HDMI, the MaaXBoard booted successfully, but Weston opened only a **tiny terminal window in the top-left corner** of the screen. It wasn't practical for testing or debugging because it restricted visibility and didn't give me full shell access. This section covers how I debugged and reconfigured Weston so the board booted directly into a full-screen root console.
 
 ---
 
@@ -28,7 +28,7 @@ systemctl disable weston.service
 ```
 After rebooting, the board no longer launched the GUI. It booted into a blank screen with no shell.
 
-### Step 2 — Boot Straight to the Root Console
+### Step 2: Boot Straight to the Root Console
 To make the board boot directly into a usable terminal, I changed the system target:
 ```bash
 systemctl set-default multi-user.target

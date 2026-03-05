@@ -1,6 +1,8 @@
 # 3 · Flashing the SD Card
 
-## Week 3 — Flashing Process
+This section writes the built `.wic` image to an SD card so the MaaXBoard can boot from it.
+
+## Week 3: Flashing Process
 
 After successfully building the full `avnet-image-full` Yocto image, I needed to flash it to an SD card to boot the MaaXBoard.
 
@@ -11,12 +13,12 @@ sudo dd if=avnet-image-full-maaxboard.wic of=/dev/sdX bs=4M status=progress
 
 ---
 
-### Step 1 — Identifying the SD Card Device
-I plugged the SD card reader into my host and connected it to my VM under the USB tab. Now that it was attached, Ubunut would be able to detected it. For me, the SD reader was assigned under
+### Step 1: Identifying the SD Card Device
+I plugged the SD card reader into my host and connected it to my VM under the USB tab. Once it was attached, Ubuntu could detect it. I identified the device with:
 ```bash
-sbd
+lsblk
 ```
-I knew because my SD card was around 30 GB. To verify, after the boot, the card was partitioned into a boot and root filesystem.
+My SD card was around 30 GB. After boot, the card was partitioned into a boot and root filesystem, which I used to confirm the right device.
 
 ### Inserting the SD card and setting up the MaaxBoard to a serial connection
 After flashing, I inserted the SD card into the MaaXBoard, connected:
